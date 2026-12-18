@@ -1,0 +1,28 @@
+| Command | Meaning |
+|---|---|
+| `git init` | Create a local Git repository |
+| `git clone` | Copy a remote repository locally |
+| `git status` | Show working-tree and staging status |
+| `git add` | Stage changes |
+| `git commit` | Save staged changes in local history |
+| `git push` | Send local commits to a remote |
+| `git fetch` | Download remote references and objects |
+| `git pull` | Fetch and integrate remote changes |
+| `git branch` | List or manage branches |
+| `git switch` | Switch branches |
+| `git merge` | Combine branch histories |
+| `git rebase` | Reapply commits on a new base |
+| `git stash` | Temporarily save uncommitted changes |
+| `git revert` | Undo a commit by creating a new commit |
+| `git reset` | Move the current branch to another commit |
+| `git cherry-pick` | Apply a selected commit |
+| `git tag` | Mark a point in history, often a release |
+| `git remote -v` | Show configured remote repositories |
+
+## Remember
+
+- Working directory → `git add` → Staging area → `git commit` → Local repository → `git push` → Remote repository.
+- Git is the version-control tool; GitHub is a hosting and collaboration platform.
+- Check `git status` often.
+- Be careful with destructive commands such as `git reset --hard` and `git clean -f`.
+
