@@ -1,0 +1,188 @@
+Day 5 & Day 6 – Advanced Git and GitHub Workflow
+
+Objective
+
+Learn advanced Git operations and understand real-world Git collaboration workflows, including branching, merging, stash, merge conflict resolution, revert, reset, and version tagging.
+
+Topics Covered
+
+Git branching and branch management
+
+Creating and switching branches
+
+Git merge
+
+Git stash
+
+Git diff and Git log
+
+Git fetch vs Git pull
+
+Git merge conflict resolution
+
+Pull requests and code reviews
+
+Git revert vs Git reset
+
+Git tags and release management
+
+Practical Tasks Completed
+
+1. Git Branch Management
+
+Created and switched to feature branches.
+
+git branch
+git switch -c feature/day05
+git switch main
+
+2. Git Commit and Push
+
+Created deployment configuration and pushed changes to GitHub.
+
+git add .
+git commit -m "Added deployment configuration"
+git push -u origin feature/day05
+
+3. Git Merge
+
+Merged feature branch changes into the main branch.
+
+git switch main
+git pull origin main
+git merge feature/day05
+git push origin main
+
+4. Git Stash
+
+Practised temporarily saving unfinished changes.
+
+git stash
+git stash list
+git stash pop
+
+5. Git Merge Conflict Resolution
+
+Created two branches and modified the same file differently to simulate a merge conflict.
+
+git switch -c feature/conflict-demo
+git switch main
+git merge feature/conflict-demo
+
+Resolved the conflict manually by reviewing both changes, removing conflict markers, and saving the required final content.
+
+Committed the resolved changes:
+
+git add .
+git commit -m "Resolved merge conflict"
+
+6. Git Revert
+
+Practised reversing a previous commit safely.
+
+git revert <commit-id>
+
+7. Git Reset
+
+Practised moving the current branch pointer to an earlier commit.
+
+git reset --soft HEAD~1
+
+Understood the differences between soft, mixed, and hard reset.
+
+8. Git Tags
+
+Practised creating and pushing release tags.
+
+git tag v1.0
+git push origin v1.0
+
+Important Git Commands
+
+Command
+
+Purpose
+
+git branch
+
+List branches
+
+git switch
+
+Switch branches
+
+git merge
+
+Merge branches
+
+git stash
+
+Temporarily save changes
+
+git stash pop
+
+Restore stashed changes
+
+git diff
+
+Compare changes
+
+git log
+
+View commit history
+
+git fetch
+
+Download remote updates
+
+git pull
+
+Download and integrate changes
+
+git revert
+
+Reverse a commit
+
+git reset
+
+Move branch pointer
+
+git tag
+
+Create release tags
+
+Key Learnings
+
+Understood Git branching strategies.
+
+Learned how to manage feature branches.
+
+Practised merging changes into the main branch.
+
+Learned how to temporarily save unfinished work.
+
+Understood Git fetch and Git pull.
+
+Practised identifying and resolving merge conflicts.
+
+Learned collaborative development using pull requests and code reviews.
+
+Understood Git revert and Git reset.
+
+Practised version tagging for application releases.
+
+Real-World DevOps Application
+
+In real-world DevOps projects, multiple developers work on different features simultaneously.
+
+Git branching, merging, pull requests, code reviews, and conflict resolution help teams collaborate efficiently and maintain application code quality.
+
+These workflows are also important in CI/CD pipelines, where code changes trigger automated build, test, and deployment processes.
+
+Outcome
+
+Successfully practised advanced Git and GitHub workflows and gained practical understanding of collaborative version control.
+
+Status: Day 5 & Day 6 Completed.
+
+Next: Day 7 – AWS Cloud Fundamentals and AWS CLI Automation.
