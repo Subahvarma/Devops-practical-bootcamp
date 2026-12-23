@@ -1,0 +1,6 @@
+git switch -c feature/stash-demo
+echo "Temporary configuration" > temp.txt
+
+git stash
+git stash list
+git stash pop
